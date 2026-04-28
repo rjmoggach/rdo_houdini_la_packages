@@ -1,0 +1,18 @@
+{
+    "path": "$SIDEFXLABS",
+    "load_package_once": true,
+    "enable": "${PKG_LABS-true}",
+    "env": [
+        {
+            "SIDEFXLABS": "$HOUDINI_PACKAGE_PATH/SideFXLabs"
+        },
+        {
+            "PATH": {
+                "method": "prepend",
+                "value": [
+                    "$SIDEFXLABS/bin"
+                ]
+            }
+        }
+    ]
+}

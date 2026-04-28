@@ -1,0 +1,34 @@
+{
+    "enable": "${PKG_RDO_LA-true}",
+    "env": [
+        {
+            "RDO_LA_PKG": {
+                "value": "$HSITE/houdini20.5/packages/rdo_la",
+                "method": "replace"
+            }
+        },
+        {
+            "DOTL": {
+                "value": "$RDO_LA_PKG/otls",
+                "method": "replace"
+            }
+        },
+        {
+            "HOUDINI_OTLSCAN_PATH": {
+                "value": "$DOTL;$HOUDINI_OTLSCAN_PATH",
+                "method": "replace"
+            }
+        },
+        {
+            "HOUDINI_SPLASH_FILE": {
+                "value": "$RDO_LA_PKG/splash/splash2026.jpg",
+                "method": "replace"
+            }
+        },
+        {
+            "HOUDINI_SPLASH_MESSAGE": "Version: ${HOUDINI_VERSION}"
+        }
+    ],
+    "path": "$RDO_LA_PKG",
+    "package_path": "$RDO_LA_PKG"
+}

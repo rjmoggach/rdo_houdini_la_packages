@@ -1,0 +1,38 @@
+{
+    "enable": "$USER == 'rmoggach'",
+    "env": [
+        {
+            "HOUDINI_OCL_DEVICETYPE": "GPU"
+        },
+        {
+            "HOUDINI_OCL_VENDOR": [
+                {"houdini_os != 'windows'" : ""},
+                {"houdini_os == 'windows'" : "NVIDIA Corporation"}
+            ]
+        },
+        {
+            "HOUDINI_OCL_DEVICENUMBER": [
+                {"houdini_os != 'windows'" : ""},
+                {"houdini_os == 'windows'" : "0"}
+            ]
+        },
+        {
+            "PKG_AELIB": "true"
+        },
+        {
+            "PKG_MOPS": "true"
+        },
+        {
+            "PKG_QLIB": "true"
+        },
+        {
+            "PKG_REDSHIFT": "true"
+        },
+        {
+            "PKG_LABS": "true"
+        },
+        {
+            "PKG_ODFX": "false"
+        }
+    ]
+}

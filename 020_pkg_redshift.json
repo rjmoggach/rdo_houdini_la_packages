@@ -1,0 +1,22 @@
+{
+    "enable": "${PKG_REDSHIFT-true}",
+    "env": [
+        {
+            "HOUDINI_DSO_ERROR": 2,
+            "HOU_RS_VERSION": "20.5.684"
+        },
+        {
+            "PATH": {
+                "value": [
+                    {"houdini_os == 'windows'" : "C:/ProgramData/Redshift/bin"},
+                    {"houdini_os == 'macos'" : "/Applications/redshift/bin"}
+                ],
+                "method": "append"
+            }
+        }
+    ],
+    "path": [
+        {"houdini_os == 'windows'" : "C:/Program Files/Maxon Redshift 2026/Plugins/Houdini/${HOU_RS_VERSION}"},
+        {"houdini_os == 'macos'" : "/Applications/redshift/redshift4houdini/${HOUDINI_VERSION}"}
+    ]
+}

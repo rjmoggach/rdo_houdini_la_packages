@@ -1,0 +1,13 @@
+{
+    "enable": "${PKG_MOPS-true}",
+    "recommends": "houdini_version >= '17.5.321'",
+    "env": [
+        {
+            "MOPS": "$HSITE/packages/MOPS_v1.10.2"
+        },
+        {
+            "HOUDINI_PYTHONWARNINGS": "ignore"
+        }
+    ],
+    "path": "$MOPS"
+}

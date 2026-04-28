@@ -1,0 +1,17 @@
+{
+    "enable": "${PKG_AELIB-true}",
+    "env": [
+        {
+            "AELIB": "$HSITE/packages/Aelib_1.2"
+        },
+        {
+            "AEOTL": "$AELIB/otls"
+        },
+        {
+            "HOUDINI_OTLSCAN_PATH": "$AEOTL;$HOUDINI_OTLSCAN_PATH"
+        }
+    ],
+    "path": "$AELIB",
+    "package_path": "$AELIB"
+}
+

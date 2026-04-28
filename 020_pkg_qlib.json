@@ -1,0 +1,16 @@
+{
+    "enable": "${PKG_QLIB-true}",
+    "recommends": "houdini_version >= '17.5.321'",
+    "env": [
+        {
+            "QLIB": "$HSITE/packages/qLib_v17.5.321"
+        },
+        {
+            "QOTL": "$QLIB/otls"
+        },
+        {
+            "HOUDINI_OTLSCAN_PATH": "$QOTL/base;$QOTL/future;$QOTL/experimental;$HOUDINI_OTLSCAN_PATH"
+        }
+    ],
+    "path": "$QLIB"
+}

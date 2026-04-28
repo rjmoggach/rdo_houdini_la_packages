@@ -1,0 +1,57 @@
+{
+    "enable": true,
+    "env": [
+        {
+            "RDO": {
+                "value": [
+                    {"houdini_os != 'windows'" : "/rdo"},
+                    {"houdini_os == 'windows'" : "//la-qumulo-a"}
+                ],
+                "method": "replace"
+            },
+            "RDO_LA": {
+                "value": [
+                    {"houdini_os != 'windows'" : "/rdo/la"},
+                    {"houdini_os == 'windows'" : "L:/"}
+                ],
+                "method": "replace"
+            }
+        },
+        {
+            "RDO_LA_ASSETS": {
+                "value": "$RDO_LA/bank",
+                "method": "replace"
+            }
+        },
+        {
+            "HOUDINI_OUTLINEFONT_PATH": {
+                "value": "$RDO_LA_ASSETS/fonts",
+                "method": "prepend"
+            }
+        },
+        {
+            "SHOWS": {
+                "value": "$RDO/shows",
+                "method": "replace"
+            }
+        },
+        {
+            "HDRI": {
+                "value": "$RDO_LA_ASSETS/images/hdri",
+                "method": "replace"
+            }
+        },
+        {
+            "BOKEH": {
+                "value": "$RDO_LA_ASSETS/images/bokeh",
+                "method": "replace"
+            }
+        },
+        {
+            "PYTHONDONTWRITEBYTECODE": {
+                "value": "1",
+                "method": "replace"
+            }
+        }
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "enable": false,
+    "env": [
+        {
+            "RDO_PIPE": {
+                "value": false,
+                "method": "replace"
+            }
+        },
+        {
+            "RDO_OCIO": {
+                "value": false,
+                "method": "replace"
+            }
+        },
+        {
+            "RDO_SHOW": {
+                "value": false,
+                "method": "replace"
+            }
+        }
+    ],
+    "path": "$RDO_LA",
+    "package_path": "$RDO_LA/tools/software/houdini/${HOUDINI_VERSION}"
+}

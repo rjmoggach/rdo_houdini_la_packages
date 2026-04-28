@@ -1,0 +1,41 @@
+{
+    "enable": "${RDO_LA_PIPE-true}",
+    "env": [
+        {
+            "PKG_RDO_LA": {
+                "value": "${RDO_LA_PIPE-true}",
+                "method": "replace"
+            }
+        },
+        {
+            "PKG_AELIB": {
+                "value": "${RDO_LA_PIPE-true}",
+                "method": "replace"
+            }
+        },
+        {
+            "PKG_MOPS": {
+                "value": "${RDO_LA_PIPE-true}",
+                "method": "replace"
+            }
+        },
+        {
+            "PKG_QLIB": {
+                "value": "${RDO_LA_PIPE-true}",
+                "method": "replace"
+            }
+        },
+        {
+            "PKG_REDSHIFT": {
+                "value": "${RDO_LA_PIPE-true}",
+                "method": "replace"
+            }
+        },
+        {
+            "PKG_LABS": {
+                "value": "${RDO_LA_PIPE-true}",
+                "method": "replace"
+            }
+        }
+    ]
+}
